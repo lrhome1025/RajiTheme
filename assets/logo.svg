@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="remBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EBF4FF"/>
+      <stop offset="50%" stop-color="#D7E9FF"/>
+      <stop offset="100%" stop-color="#F6E2EE"/>
+    </linearGradient>
+    <linearGradient id="remCrystal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#90BFF9"/>
+      <stop offset="100%" stop-color="#3472CC"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#remBg)" stroke="#90BFF9" stroke-width="3"/>
+  <!-- Rem Ice Crystal -->
+  <g transform="translate(64,64)">
+    <polygon points="0,-36 10,-12 34,-12 15,4 22,30 0,15 -22,30 -15,4 -34,-12 -10,-12" fill="url(#remCrystal)" opacity="0.22"/>
+    <g stroke="#3472CC" stroke-width="4" stroke-linecap="round">
+      <line x1="0" y1="-32" x2="0" y2="32"/>
+      <line x1="-28" y1="-16" x2="28" y2="16"/>
+      <line x1="-28" y1="16" x2="28" y2="-16"/>
+    </g>
+    <circle cx="0" cy="0" r="10" fill="#FFFFFF" stroke="#3472CC" stroke-width="3.5"/>
+    <circle cx="0" cy="0" r="4" fill="#90BFF9"/>
+  </g>
+  <!-- Rem Pink Ribbon X-Clip Accent -->
+  <g transform="translate(92,36)" stroke="#C85D9C" stroke-width="4.5" stroke-linecap="round">
+    <line x1="-8" y1="-8" x2="8" y2="8"/>
+    <line x1="8" y1="-8" x2="-8" y2="8"/>
+  </g>
+</svg>
