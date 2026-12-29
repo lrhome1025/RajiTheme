@@ -49,12 +49,7 @@
       "opacity": 0.96
     },
     "chat": {
-      "src": "assets/rem-watercolor-bg.svg",
-      "rendering": "auto",
-      "opacity": 0.95
-    },
-    "chatColumn": {
-      "src": "assets/rem-chat-column.webp",
+      "src": "assets/rem-chat-right.webp",
       "rendering": "auto",
       "opacity": 1
     }
