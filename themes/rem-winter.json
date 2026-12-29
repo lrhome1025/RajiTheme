@@ -1,0 +1,62 @@
+{
+  "id": "rem-winter",
+  "label": "Rem Winter Maid",
+  "mode": "light",
+  "seeds": {
+    "background": "#FAFBFD",
+    "foreground": "#242B3D",
+    "primary": "#3472CC",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#9E4A8A",
+    "sidebar": "#F2F6FC",
+    "card": "#FFFFFF",
+    "homeGlow": "#90BFF944",
+    "border": "#D6E3F5B8",
+    "cardBorder": "#CBDDF5D9",
+    "link": "#2B6CB0",
+    "success": "#237A57",
+    "warning": "#9E6214",
+    "error": "#C53B5E",
+    "sidebarStrong": "#E8F0FA",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#A3C1E6",
+    "cardBorderStrong": "#95B7E2"
+  },
+  "syntax": {
+    "comment": "#6B7B95",
+    "punctuation": "#6E7E96",
+    "property": "#2E74A8",
+    "deleted": "#C53B5E",
+    "inserted": "#237A57",
+    "tag": "#A44B8E",
+    "constant": "#5B52B5",
+    "number": "#B55A30",
+    "string": "#257A6B",
+    "attrName": "#2E74A8",
+    "builtin": "#3472CC",
+    "operator": "#4A6587",
+    "variable": "#242B3D",
+    "attrValue": "#257A6B",
+    "keyword": "#A44B8E",
+    "function": "#2F6FD0",
+    "className": "#5B52B5",
+    "regex": "#B55A30"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/rem-watercolor-bg.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/rem-watercolor-bg.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chatColumn": {
+      "src": "assets/rem-chat-column.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
